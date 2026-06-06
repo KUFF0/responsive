@@ -1,0 +1,97 @@
+header {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  padding: 1px 10%;
+  background-color: #ec5e2a;
+}
+
+header .logo {
+  cursor: pointer;
+  margin-right: auto;
+  width: 20px;
+}
+
+header .nav_links {
+  list-style: none;
+}
+
+header .nav_links li {
+  display: inline-block;
+  padding: 0px 20px;
+}
+
+header .nav_links li a {
+  transition: all 0.3s ease 0s;
+  font-size: 15px;
+}
+
+header .nav_links li a:hover {
+  color: #fff;
+}
+
+header li,
+header a,
+header button {
+  font-size: 16px;
+  color: rgba(255, 255, 255, 0.5803921569);
+  text-decoration: none;
+}
+
+header .burger,
+header .brg,
+header .main {
+  display: none;
+}
+
+header .flag {
+  margin: 10px;
+  width: 40px;
+  cursor: pointer;
+}
+
+@media (max-width: 1024px) {
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1px 10%;
+    background-color: rgba(202, 200, 199, 0.2470588235);
+  }
+
+  header .flag {
+    border: rgba(0, 0, 0, 0.0392156863) solid 1px;
+  }
+
+  header .nav_links,
+  header .logo {
+    display: none;
+  }
+
+  header .burger,
+  header .brg,
+  header .main {
+    display: block;
+    list-style: none;
+  }
+
+  header .burger li {
+    display: inline-block;
+    padding: 0px 20px;
+  }
+
+  header .brg,
+  header .main {
+    cursor: pointer;
+    margin-right: auto;
+  }
+
+  header .brg,
+  header .main,
+  header .search,
+  header .cart {
+    height: 15px;
+  }
+}
+
+/*# sourceMappingURL=style.css.map */
